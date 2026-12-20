@@ -1,0 +1,6 @@
+for seat in range(1,6):
+    if seat == 3:
+        continue 
+        
+    print("Avaible seat:", seat)
+    
